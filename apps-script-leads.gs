@@ -52,7 +52,7 @@ function abaLeads_() {
   if (!aba) {
     aba = planilha.insertSheet(ABA);
     aba.appendRow(COLUNAS);
-    aba.getRange(1, 1, 1, COLUNAS.length).setFontWeight('bold').setBackground('#2EE96F').setFontColor('#FFFFFF');
+    aba.getRange(1, 1, 1, COLUNAS.length).setFontWeight('bold').setBackground('#92FF29').setFontColor('#FFFFFF');
     aba.setFrozenRows(1);
     aba.getRange('D:D').setNumberFormat('@');  // WhatsApp como texto
   }
@@ -78,7 +78,7 @@ function enviarEbook_(p) {
       '<p>Aqui está o seu e-book gratuito <b>Guia do TEMI</b> — o primeiro passo da sua preparação para o ' +
       'Título de Especialista em Medicina Intensiva.</p>' +
       '<p style="margin:26px 0"><a href="' + LINK_EBOOK + '" style="display:inline-block;padding:13px 26px;' +
-      'background:#2EE96F;color:#ffffff;border-radius:999px;text-decoration:none;font-weight:bold">Baixar o e-book</a></p>' +
+      'background:#92FF29;color:#ffffff;border-radius:999px;text-decoration:none;font-weight:bold">Baixar o e-book</a></p>' +
       '<p>Quer saber mais sobre o Preparatório TEMI? <a href="' + WHATSAPP + '">Fale com a gente no WhatsApp</a>.</p>' +
       '<p>Equipe Intensive Talks</p></div>'
   });
