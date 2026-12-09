@@ -68,7 +68,7 @@ ol,ul{list-style:none}
 
 /* ═══ PÁGINA / FUNDO ══════════════════════════════════════════ */
 .page{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
-/* grade sutil + arco de luz azul (assinatura TEMI) */
+/* grade sutil + arco de luz verde (assinatura TEMI) */
 .page::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 85% 70% at 40% 35%,#000 25%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 85% 70% at 40% 35%,#000 25%,transparent 100%);pointer-events:none}
 .page::after{content:'';position:absolute;top:-380px;left:50%;transform:translateX(-50%);width:170%;height:520px;border-radius:50%;background:radial-gradient(ellipse at 50% 100%,rgba(146,255,41,.5) 0%,rgba(146,255,41,.12) 42%,transparent 68%);filter:blur(10px);pointer-events:none}
 .wm{position:absolute;left:-3vw;bottom:-6vw;font-size:31vw;font-weight:900;letter-spacing:-1.6vw;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(182,255,110,.075);pointer-events:none;user-select:none;z-index:0}
@@ -97,7 +97,7 @@ ol,ul{list-style:none}
 .badge-dot{width:6px;height:6px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc)}
 h1{font-size:clamp(34px,3.7vw,52px);font-weight:800;letter-spacing:-1px;line-height:1.07}
 h1 .grad{background:linear-gradient(100deg,#A8FF52 0%,#E2FFC2 55%,#A8FF52 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-h1 .tep{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.45)}
+h1 .hl{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.45)}
 .lead{position:relative;margin-top:20px;padding-left:18px;max-width:600px;font-size:17px;color:var(--gl);line-height:1.62}
 .lead::before{content:'';position:absolute;left:0;top:4px;bottom:4px;width:3px;border-radius:3px;background:linear-gradient(var(--acc),rgba(146,255,41,.15))}
 .lead strong{color:var(--white);font-weight:700}
@@ -168,9 +168,9 @@ h1 .tep{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.4
 .ctrl .ic{position:absolute;left:16px;top:50%;width:18px;height:18px;transform:translateY(-50%);stroke:var(--gm);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;transition:stroke .2s}
 .ctrl input,.ctrl select{width:100%;height:52px;padding:0 44px 0 46px;border-radius:14px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.04);color:var(--white);font:500 15.5px/1 var(--font);caret-color:var(--acc-l);outline:none;-webkit-appearance:none;appearance:none;transition:border-color .2s,box-shadow .2s,background .2s}
 .ctrl select{padding-right:70px;cursor:pointer}
-.ctrl select:invalid{color:#666a74}
+.ctrl select:invalid{color:#868a94}
 .ctrl option{background:#0e1016;color:var(--white)}
-.ctrl input::placeholder{color:#5c6069}
+.ctrl input::placeholder{color:#868a94}
 .ctrl input:hover,.ctrl select:hover{border-color:rgba(255,255,255,.22)}
 .ctrl input:focus,.ctrl select:focus{border-color:var(--acc);background:rgba(146,255,41,.07);box-shadow:0 0 0 4px rgba(146,255,41,.18)}
 .ctrl:focus-within .ic{stroke:var(--acc-l)}
@@ -318,6 +318,7 @@ h1 .tep{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.4
   .m-check path{stroke-dashoffset:0}
 }
 </style>
+<noscript><style>[data-r]{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
@@ -338,7 +339,7 @@ h1 .tep{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.4
 
       <div class="copy" data-r>
         <span class="badge"><span class="badge-dot"></span>Pré-lançamento · Preparatório TEMI 2027</span>
-        <h1>Ganhe um <span class="grad">e-book gratuito</span> com os primeiros passos da sua preparação para o <span class="tep">TEMI</span></h1>
+        <h1>Ganhe um <span class="grad">e-book gratuito</span> com os primeiros passos da sua preparação para o <span class="hl">TEMI</span></h1>
         <p class="lead">Esse é o seu primeiro passo para se preparar para a prova de <strong>Título de Especialista em Medicina Intensiva em 2027</strong>: entenda como tudo funciona antes de abrir o primeiro livro.</p>
       </div>
 
@@ -408,7 +409,7 @@ h1 .tep{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.4
             <label for="f-whats">WhatsApp com DDD</label>
             <div class="ctrl">
               <svg class="ic" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
-              <input id="f-whats" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(85) 99999-9999" maxlength="16" required aria-describedby="e-whats">
+              <input id="f-whats" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(85) 99999-9999" required aria-describedby="e-whats">
               <svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#92FF29"/><path d="m7.5 12.5 3 3 6-6.5" fill="none" stroke="#0c1402" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
             <p class="err" id="e-whats" aria-live="polite"></p>
