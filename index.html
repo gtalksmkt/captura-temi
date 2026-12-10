@@ -10,7 +10,12 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gtalksmkt.github.io/captura-temi/">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://gtalksmkt.github.io/captura-temi/img/og-ebook-temi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="E-book gratuito: Guia de introdução à prova TEMI 2027, com Dr. Adailton Braga e Dra. Maria Helena">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gtalksmkt.github.io/captura-temi/img/og-ebook-temi.jpg">
 <meta name="theme-color" content="#030504">
 <link rel="icon" href="img/logo-intensive-talks.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -79,8 +84,6 @@ ol,ul{list-style:none}
 .brands{display:flex;align-items:center;gap:14px;min-width:0}
 .brand-sep{width:1px;height:26px;background:rgba(255,255,255,.18);flex-shrink:0}
 .logo{height:34px;width:auto;min-width:0}
-.b-blank{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:22px;background:radial-gradient(ellipse at 50% 30%,rgba(146,255,41,.2),transparent 65%),linear-gradient(165deg,#1c2a0c,#0a1004)}
-.b-blank span{font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:rgba(255,255,255,.45)}
 .top-wpp{display:inline-flex;align-items:center;gap:9px;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);font-size:13.5px;font-weight:600;color:var(--gl);transition:border-color .2s,background .2s,color .2s}
 .top-wpp:hover{border-color:rgba(37,211,102,.5);background:rgba(37,211,102,.07);color:var(--white)}
 .top-wpp b{font-weight:600;color:var(--gm)}
@@ -107,7 +110,7 @@ h1 .hl{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.45
 .book-glow{position:absolute;left:50%;top:44%;width:calc(var(--bw) * 1.9);height:calc(var(--bw) * 1.9);transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(146,255,41,.42),rgba(146,255,41,.1) 60%,transparent);filter:blur(18px);pointer-events:none}
 .book-float{position:relative;z-index:1;perspective:1500px;animation:bob 6.5s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.book{--ry:26deg;--rx:4deg;position:relative;width:var(--bw);height:calc(var(--bw) * 16 / 9);transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.book{--ry:26deg;--rx:4deg;position:relative;width:var(--bw);height:calc(var(--bw) * 1.414);transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .b-face{position:absolute;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .b-front{inset:0;transform:translateZ(calc(var(--bt) / 2));border-radius:2px 7px 7px 2px;overflow:hidden;background:#0f1706;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
 .b-front img{width:100%;height:100%;object-fit:cover}
@@ -125,7 +128,7 @@ h1 .hl{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.45
 .mchip-l{font-size:10px;color:var(--gm);font-weight:600;letter-spacing:.5px;text-transform:uppercase}
 .mchip-v{font-size:17px;font-weight:900;letter-spacing:-.3px;line-height:1.2;color:var(--white)}
 .mchip-v em{font-style:normal;color:var(--acc)}
-.mchip-1{top:26px;right:-22px}
+.mchip-1{top:-12px;right:-22px}
 .mchip-2{bottom:64px;left:-14px}
 
 /* conteúdo do e-book */
@@ -298,7 +301,7 @@ h1 .hl{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.45
   .mock{--bw:158px;padding:22px 0 40px}
   .mchip{padding:8px 11px;border-radius:12px}
   .mchip-v{font-size:14.5px}
-  .mchip-1{top:22px;right:calc(50% - 168px)}
+  .mchip-1{top:-6px;right:calc(50% - 168px)}
   .mchip-2{bottom:62px;left:calc(50% - 168px)}
   .fbox{margin:0;padding:26px 20px 22px;border-radius:22px}
   .fbox h2{font-size:23px}
@@ -347,8 +350,7 @@ h1 .hl{color:var(--acc);font-weight:900;text-shadow:0 0 50px rgba(146,255,41,.45
         <div class="book-glow"></div>
         <div class="book-float">
           <div class="book" id="book">
-            <!-- CAPA: quando chegar, troque o bloco .b-blank por <img src="img/capa-ebook-temi.jpg" alt="Capa do e-book Guia do TEMI"> -->
-            <div class="b-face b-front"><div class="b-blank"><span>Capa em breve</span></div></div>
+            <div class="b-face b-front"><img src="img/capa-ebook-temi.jpg" alt="Capa do e-book Guia de introdução à prova TEMI 2027" width="640" height="905"></div>
             <div class="b-face b-spine" aria-hidden="true"><span>Guia do <em>TEMI</em> · Intensive Talks</span></div>
             <div class="b-face b-pages"></div>
             <div class="b-face b-back"></div>
